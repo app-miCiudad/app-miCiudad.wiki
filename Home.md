@@ -1,1 +1,1 @@
-Welcome to the app-miCiudad wiki!
+Bienvenidos a las wiki de "Mi Ciudad"!
