@@ -1,14 +1,11 @@
 ### Sprint N° 2  - 29 mayo / 9 Junio
 
-Tuvimos un inconveniente con las Wikis de Github, y por alguna razón no nos figuran. Seguimos documentando el seguimiento del proyecto, hasta encontrar la solucion y volcar la informacion reunida en Github como corresponde.
-
-
 ***
 
 Creamos la segunda entidad ‘Obra’, con sus respectivos atributos:
 
 Atributos:
-	Nombre Obra (Id)
+Nombre Obra (Id)
 Fecha inicio
 Fecha final
 Estado
