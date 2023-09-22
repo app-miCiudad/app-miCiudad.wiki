@@ -2,10 +2,18 @@
 
 ***
 
-Creamos la segunda entidad ‘Obra’, con sus respectivos atributos:
+Dentro de las tareas realizadas durante este Sprint enccontramos:
 
-Atributos:Nombre Obra (Id) / Fecha inicio / Fecha final / Estado / Presupuesto / Barrio	
+* Eliminamos los modulos "test".
+ 
+* Se creo la primera entidad ‘Barrio’, con sus atributos correspondientes.
+
+Atributos: Nombre barrio / Obras
+
+* Modificamos la base de datos para que figure como ‘miCiudad’
+
 
 ## Reunión de Retrospectiva
+
 El día viernes 9 de Junio, nos reunimos y llegamos a la conclusión de que tenemos que mejorar el manejo de Github, para no tener inconvenientes con las herramientas disponibles.
-Con respecto al proyecto, se pudo avanzar con otra entidad.
+Con respecto al proyecto, se pudo avanzar con la creaación de una entidad.
