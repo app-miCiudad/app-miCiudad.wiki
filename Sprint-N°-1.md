@@ -15,7 +15,7 @@ Obras
 
 * Modificamos la base de datos para que figure como ‘miCiudad’
 
-## Retrospectiva
+## Reunión de Retrospectiva
 
 El día viernes 26 de Mayo, finalizamos nuestro primer Sprint, en el que se realizo la reunión de retrospectiva correspondiente, llegando a la conclusíon de que se ha realizado un buen trabajo, en el que todos los participantes del equipo pueden dar su punto de vista y ser escuchados; con respecto al proyecto en si, pudimos avanzar creando la primera entidad, como se menciono anteriomente, guiandonos del tutorial PetClinic, que nos brinda la página de Apache Causeway.
 
