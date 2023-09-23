@@ -3,6 +3,8 @@
 ***
 Tareas realizadas:
 
+*Creamos una nueva entidad "Empresas" 
+
 *Comenzamos a utilizar React para el Frontend
 
 ## Reunión de Retrospectiva
