@@ -6,7 +6,9 @@ Dentro de las tareas realizadas enccontramos:
 
 * Creación de la segunda entidad ‘Obra’, con sus respectivos atributos:
 
-Atributos: Nombre Obra (Id) / Fecha inicio / Fecha final / Estado / Presupuesto / Barrio	
+Atributos: Nombre Obra (Id) / Fecha inicio / Fecha final / Estado / Presupuesto / Barrio
+
+* Creamos la relación entre las dos entidades	
 
 ## Reunión de Retrospectiva
 
