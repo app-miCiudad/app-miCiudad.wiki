@@ -1,1 +1,10 @@
-14 de agosto 25 agsot
+###  SPRINT N° 5 - 14 Agosto / 25 Agosto
+
+***
+Tareas realizadas:
+
+* Se conecto el proyecto con la base de datos 'postgresql' a través del pgadmin.
+
+## Reunión de Retrospectiva
+
+En la reunión llegamos a la conclusión que la conexión con la base de datos, nos llevo más de lo esperado, pero se pudo lograr durante este Sprint.
