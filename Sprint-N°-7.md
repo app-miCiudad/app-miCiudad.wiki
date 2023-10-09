@@ -10,4 +10,4 @@ Tareas realizadas:
  
 ## Reunión de Retrospectiva
 
-Durante este Sprint analizamos junto con el profesor, el hecho de complejizar nuestro proyecto, y lo logramos agregando entidades, y por lo tanto funcionalidad. 
+Durante este Sprint analizamos junto con el profesor, el hecho de complejizar nuestro proyecto; lo logramos agregando entidades, y por lo tanto funcionalidad. 
