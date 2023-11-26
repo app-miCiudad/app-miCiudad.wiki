@@ -1,4 +1,4 @@
-###  SPRINT N°4 
+###  SPRINT N°04 
 
 Fecha de inicio de Sprint: 26 Junio.
 
