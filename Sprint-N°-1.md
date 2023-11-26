@@ -1,6 +1,7 @@
 ###  SPRINT N°1
 
 Fecha de inicio de Sprint: 15 Mayo.
+
 Fecha de finalizacion de Sprint: 27 Mayo.
 
 ## Scrum diario
