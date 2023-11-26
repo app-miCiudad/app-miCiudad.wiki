@@ -1,4 +1,4 @@
-###  SPRINT N°1
+###  SPRINT N°01
 
 Fecha de inicio de Sprint: 15 Mayo.
 
