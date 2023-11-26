@@ -1,4 +1,4 @@
-###  SPRINT N° 5 - 14 Agosto / 25 Agosto
+###  SPRINT N° 05 
 
 Fecha de inicio de Sprint: 14 Agosto.
 
