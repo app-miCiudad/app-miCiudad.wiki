@@ -1,4 +1,8 @@
-###  SPRINT N° 3 - 12 Junio / 23 Junio 
+###  SPRINT N° 3 
+
+Fecha de inicio de Sprint: 12 Junio.
+
+Fecha de finalizacion de Sprint: 23 Junio.
 
 ***
 
