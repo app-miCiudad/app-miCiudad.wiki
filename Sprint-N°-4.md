@@ -1,4 +1,8 @@
-###  SPRINT N°4 - 26 Junio / 8 Julio
+###  SPRINT N°4 
+
+Fecha de inicio de Sprint: 26 Junio.
+
+Fecha de finalizacion de Sprint: 8 Julio.
 
 ***
 
@@ -12,4 +16,4 @@ Tareas realizadas:
 
 ## Reunión de Retrospectiva
 
-En esta reunión quedamos conformes con lo logrado en Wicket.
+En esta reunión, realizada el día 8 de Julio, quedamos conformes con lo logrado.
