@@ -1,4 +1,8 @@
-###  SPRINT N° 6 - 28 Agosto / 8 Septiembre
+###  SPRINT N° 6
+
+Fecha de inicio de Sprint: 28 Agosto.
+
+Fecha de finalizacion de Sprint: 8 Septiembre.
 
 ***
 Tareas realizadas:
