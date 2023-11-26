@@ -1,4 +1,7 @@
-###  SPRINT N°1 - 15 Mayo / 27 Mayo
+###  SPRINT N°1
+
+Fecha de inicio de Sprint: 15 Mayo.
+Fecha de finalizacion de Sprint: 27 Mayo.
 
 ## Scrum diario
 En el primer Scrum diario realizado el día lunes 15 de Mayo, se decidio reunirse los días lunes a las 18 hs. y los días viernes en el mismo horario; la idea principal es que su duración sea de 1 hora, pudiendo exterderse lo que se concidere necesario.
