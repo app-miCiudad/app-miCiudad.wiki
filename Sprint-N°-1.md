@@ -13,8 +13,6 @@ Durante el primer Sprint se realizaron las siguientes tareas:
 
 * Tutorial "PetClinic".
 
-* Eliminamos los modulos "test".
-
 * Creamos organización en Github.
 
 El día miercoles 24 de Mayo tuvimos una reunión con la contadora de la Secretaría de Obras Públcias de la Municipalidad de Neuquén, donde nos pudo guiar con la temática elegida para realizar el Proyecto "Mi Ciudad". Pudimos obtener un panorama más claro sobre que entidades podemos crear, con sus respectivos atributos y démas.
