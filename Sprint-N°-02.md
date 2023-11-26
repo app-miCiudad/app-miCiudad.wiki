@@ -1,4 +1,4 @@
-### Sprint N° 2 
+### Sprint N°02 
 
 Fecha de inicio de Sprint: 29 mayo.
 
