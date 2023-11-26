@@ -5,6 +5,7 @@ Fecha de inicio de Sprint: 25 Septiembre.
 Fecha de finalizacion de Sprint: 6 Octubre.
 
 ***
+Tareas realizadas:
 
 En este sprint empezamos a avanzar con los reportes y también avanzamos con el frontend. Creamos un dashboard con un Template, el cual será accedido solo por administradores.
 
