@@ -1,4 +1,4 @@
-###  SPRINT N°08 - 25 Septiembre / 6 Octubre
+###  SPRINT N°08
 
 Fecha de inicio de Sprint: 25 Septiembre.
 
