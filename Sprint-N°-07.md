@@ -1,4 +1,8 @@
-###  SPRINT N° 7 - 11 Septiembre / 22 Septiembre
+###  SPRINT N° 07 
+
+Fecha de inicio de Sprint: 11 Septiembre.
+
+Fecha de finalizacion de Sprint: 22 Septiembre.
 
 ***
 
