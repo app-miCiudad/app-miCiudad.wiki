@@ -1,4 +1,4 @@
-###  SPRINT N° 6
+###  SPRINT N° 06
 
 Fecha de inicio de Sprint: 28 Agosto.
 
