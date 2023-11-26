@@ -1,4 +1,4 @@
-###  SPRINT N° 06
+###  SPRINT N° 12
 
 Fecha de inicio de Sprint: 20 Noviembre.
 
