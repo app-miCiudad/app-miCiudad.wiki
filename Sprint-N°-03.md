@@ -1,4 +1,4 @@
-###  SPRINT N° 3 
+###  SPRINT N° 03 
 
 Fecha de inicio de Sprint: 12 Junio.
 
