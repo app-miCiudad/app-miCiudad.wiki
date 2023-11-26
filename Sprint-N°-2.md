@@ -1,4 +1,8 @@
-### Sprint N° 2  - 29 mayo / 9 Junio
+### Sprint N° 2 
+
+Fecha de inicio de Sprint: 29 mayo.
+
+Fecha de finalizacion de Sprint: 9 Junio.
 
 ***
 
