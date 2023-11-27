@@ -2,11 +2,11 @@
 
 Fecha de inicio de Sprint: 12 Junio.
 
-Fecha de finalizacion de Sprint: 23 Junio.
+Fecha de finalización de Sprint: 23 Junio.
 
 ***
 
-Dentro de las tareas realizadas enccontramos:
+Dentro de las tareas realizadas encontramos:
 
 * Creación de la segunda entidad ‘Obra’, con sus respectivos atributos:
 
