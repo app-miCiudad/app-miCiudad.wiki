@@ -2,13 +2,13 @@
 
 Fecha de inicio de Sprint: 11 Septiembre.
 
-Fecha de finalizacion de Sprint: 22 Septiembre.
+Fecha de finalización de Sprint: 22 Septiembre.
 
 ***
 
 Tareas realizadas:
 
-*Agregamos dos nuevas entidades : Contacto público y contado privado, que están relacionadas con la entidad "Empresas".
+* Agregamos dos nuevas entidades : Contacto público y contado privado, que están relacionadas con la entidad "Empresas".
 
 
  
