@@ -9,8 +9,8 @@ Tareas realizadas:
 
 * Nuevos atributos para entidad: Obras -> Latitud y Longitud,
 * Corrección de errores.
-* Corrección del tipo de dato de latitud y longitud.
 * Finalizamos con los Reporte creados por Jaspersoft Studio.
+* Frontend: agregamos estadísticas e íconos.
 
 ## Reunión de Retrospectiva
 
