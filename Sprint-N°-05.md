@@ -2,7 +2,7 @@
 
 Fecha de inicio de Sprint: 14 Agosto.
 
-Fecha de finalizacion de Sprint: 25 Agosto.
+Fecha de finalización de Sprint: 25 Agosto.
 
 ***
 Tareas realizadas:
