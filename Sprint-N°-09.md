@@ -13,7 +13,7 @@ Tareas realizadas:
 
 * Finalizamos con los Reporte creados por Jaspersoft Studio.
 
-* Frontend: agregamos estadísticas e íconos.
+* Frontend: agregamos estadísticas e iconos.
 
 ## Reunión de Retrospectiva
 
