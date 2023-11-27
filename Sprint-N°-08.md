@@ -7,10 +7,14 @@ Fecha de finalización de Sprint: 6 Octubre.
 ***
 Tareas realizadas:
 
-* Creamos las relaciones entre las entidades
+* Creamos las relaciones entre las entidades.
+
 * En este sprint empezamos con los reportes.
+
 * Avanzamos con el frontend.
+
 * Creamos un dashboard con un Template, el cual será accedido solo por administradores.
+
 * Agregamos un mapa y marcadores a nuestro Frontend, para mostrar las obras a este.
 
 ## Reunión de Retrospectiva
