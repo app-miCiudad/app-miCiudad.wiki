@@ -2,7 +2,7 @@
 
 Fecha de inicio de Sprint: 26 Junio.
 
-Fecha de finalizacion de Sprint: 8 Julio.
+Fecha de finalización de Sprint: 8 Julio.
 
 ***
 
@@ -14,7 +14,7 @@ Tareas realizadas:
 
 *Se agrego el botón "Agregar Obra" en cada barrio. 
 
-*Se agrego el botón "Elimiar barrio".
+*Se agrego el botón "Eliminar barrio".
 
 ## Reunión de Retrospectiva
 
