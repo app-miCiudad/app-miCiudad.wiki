@@ -11,7 +11,9 @@ Se trabajo sobre Wicket, agregando botones con su respectiva funcionalidad.
 Tareas realizadas:
 
 *Se agrego el botón "Editar barrio".
+
 *Se agrego el botón "Agregar Obra" en cada barrio. 
+
 *Se agrego el botón "Elimiar barrio".
 
 ## Reunión de Retrospectiva
