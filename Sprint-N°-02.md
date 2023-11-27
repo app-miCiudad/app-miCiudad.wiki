@@ -2,13 +2,13 @@
 
 Fecha de inicio de Sprint: 29 mayo.
 
-Fecha de finalizacion de Sprint: 9 Junio.
+Fecha de finalización de Sprint: 9 Junio.
 
 ***
 
-Dentro de las tareas realizadas durante este Sprint enccontramos:
+Dentro de las tareas realizadas durante este Sprint encontramos:
 
-* Eliminamos los modulos "test".
+* Eliminamos los módulos "test".
  
 * Se creo la primera entidad ‘Barrio’, con sus atributos correspondientes.
 
@@ -20,4 +20,4 @@ Atributos: Nombre barrio / Obras
 ## Reunión de Retrospectiva
 
 El día viernes 9 de Junio, nos reunimos y llegamos a la conclusión de que tenemos que mejorar el manejo de Github, para no tener inconvenientes con las herramientas disponibles.
-Con respecto al proyecto, se pudo avanzar con la creaación de una entidad.
+Con respecto al proyecto, se pudo avanzar con la creación de una entidad.
