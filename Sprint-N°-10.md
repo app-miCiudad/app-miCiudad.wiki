@@ -7,9 +7,12 @@ Fecha de finalizacion de Sprint: 3 Noviembre.
 ***
 Tareas realizadas:
 
-* Avanzamos con el Frontend.
+* Avanzamos con el Frontend, agregando ventanas.
+
 * Empezamos con la conexión del Backend con el Frontend.
+
 * Probamos servicios para el Backend.
+
 * Agregamos lista de iconos debajo del mapa.
 
 ## Reunión de Retrospectiva
