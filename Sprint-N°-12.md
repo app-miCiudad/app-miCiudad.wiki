@@ -13,7 +13,7 @@ Tareas realizadas:
 
 * Trabajamos con los últimos detalles del Frontend.
 
-* Arreglo de funcionalidad de íconos.
+* Arreglo de funcionalidad de iconos.
 
 * Agregamos la ruta: "agregarBarrio"
 
