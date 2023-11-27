@@ -2,14 +2,14 @@
 
 Fecha de inicio de Sprint: 28 Agosto.
 
-Fecha de finalizacion de Sprint: 8 Septiembre.
+Fecha de finalización de Sprint: 8 Septiembre.
 
 ***
 Tareas realizadas:
 
-*Creamos una nueva entidad "Empresas" 
+* Creamos una nueva entidad "Empresas" 
 
-*Comenzamos a utilizar React para el Frontend
+* Comenzamos a utilizar React para el Frontend
 
 ## Reunión de Retrospectiva
 
