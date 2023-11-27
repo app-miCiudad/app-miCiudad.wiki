@@ -2,7 +2,7 @@
 
 Fecha de inicio de Sprint: 23 de Octubre. 
 
-Fecha de finalizacion de Sprint: 3 Noviembre.
+Fecha de finalización de Sprint: 3 Noviembre.
 
 ***
 Tareas realizadas:
